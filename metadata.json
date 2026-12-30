@@ -1,0 +1,6 @@
+{
+  "name": "YouTube Thumbnail Maker",
+  "description": "Create professional 1280x720 YouTube thumbnails directly in your browser using HTML5 Canvas with 32 templates, background eraser, stickers, and instant PNG/JPG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
